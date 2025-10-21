@@ -12,7 +12,7 @@ for csv_file in csv_files:
     sales = pd.read_csv(csv_file)
     data_frames.append(sales)
 
-# Concatinate csv data
+# Concatenate csv data
 combined_csv = pd.concat(data_frames, ignore_index=True)
 
 # Filter for pink morsel only
